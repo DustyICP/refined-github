@@ -209,25 +209,34 @@ function Introduction() {
           The introduction
         </p>
         <h2 className="font-display text-4xl leading-tight text-white sm:text-5xl">
-          A trust that keeps your secret — and your word.
+          Some things should outlive you — and none of them should depend on someone else.
         </h2>
         <div className="mx-auto mt-8 max-w-2xl space-y-6 text-lg leading-relaxed text-white/65">
           <p>
-            Ordinary inheritance leans on people who might fail you: a lawyer, an executor, a
-            company, a court. Each one must be told what you have, and trusted to act when you no
-            longer can. Sovereign Legacy removes them all.
+            For as long as there has been inheritance, it has leaned on intermediaries — a lawyer to
+            hold the will, an executor to carry it out, a court to bless it, a custodian to keep the
+            keys. Each one must be told what you have. Each one is a delay, a fee, a leak, a point of
+            failure. And none of them are you.
           </p>
           <p>
-            Your trust is <span className="text-white/85">blind</span> — sealed and encrypted so no
-            trustee, no company, not even us can see what’s inside or who inherits it. It is
-            governed by a <span className="text-white/85">dead man’s switch</span>: as long as you
-            check in, nothing happens. When your check-ins stop, the trust distributes itself —
-            exactly as you decreed, to exactly the people you named.
+            Sovereign Legacy replaces that chain of strangers with a single, incorruptible
+            mechanism. You seal your assets, credentials, documents, and final words into a trust
+            that lives on the Internet Computer. It is <span className="text-white/85">blind</span> —
+            encrypted end to end, so no trustee, no company, not even we can see what it holds or
+            whom it names.
+          </p>
+          <p>
+            The trust runs on a <span className="text-white/85">dead man’s switch</span>. While you
+            check in, it sleeps. When your check-ins stop — and only then — it wakes, verifies, and
+            distributes exactly what you left to exactly the people you chose. No probate, no
+            permission, no one standing between your intentions and the ones you love.
+          </p>
+          <p>
+            That is what it means for a legacy to be sovereign: entirely yours while you live, and
+            faithfully carried out the moment you cannot — watching over your word for as long as it
+            takes.
           </p>
         </div>
-        <p className="mt-8 text-sm italic text-white/35">
-          Placeholder copy — paste the introduction from the Claude build and I’ll typeset it here.
-        </p>
       </div>
     </section>
   )
